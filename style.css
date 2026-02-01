@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 10px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+h2 small {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+/* Add Task */
+.task-controls {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.task-controls input {
+  padding: 8px;
+  width: 65%;
+  font-size: 0.9rem;
+}
+
+.task-controls button {
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+/* Month selector */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+select {
+  padding: 8px;
+  font-size: 0.9rem;
+}
+
+/* Table */
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: max-content;
+  min-width: 100%;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+  min-width: 40px;
+  font-size: 0.85rem;
+}
+
+th {
+  background-color: #f4f4f4;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+/* Sticky task column */
+th:first-child, td:first-child {
+  position: sticky;
+  left: 0;
+  background-color: #f4f4f4;
+  font-weight: bold;
+  z-index: 1;
+  cursor: grab;
+  touch-action: none;
+}
+
+td {
+  cursor: pointer;
+}
+
+.completed {
+  background-color: #4CAF50;
+  color: white;
+  font-weight: bold;
+}
+
+/* Drag styles */
+tr.dragging {
+  opacity: 0.5;
+}
+
+tr.drag-over {
+  outline: 2px dashed #4CAF50;
+}
+
+/* Analytics */
+#analytics {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+/* Custom right-click menu */
+#contextMenu {
+  position: absolute;
+  display: none;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  z-index: 999;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+#contextMenu:hover {
+  background-color: #f4f4f4;
+}
+
+/* Mobile tweaks */
+@media (max-width: 600px) {
+  th, td {
+    padding: 14px;
+    font-size: 0.8rem;
+  }
+}

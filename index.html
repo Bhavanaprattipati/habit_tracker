@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Monthly Habit Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>📅 Monthly Habit Tracker <small>(Drag tasks to reorder • Right-click to delete)</small></h2>
+
+<!-- Add Task -->
+<div class="task-controls">
+  <input type="text" id="taskInput" placeholder="Add new task..." />
+  <button id="addTaskBtn">➕ Add</button>
+</div>
+
+<!-- Month & Year Selector -->
+<div class="controls">
+  <select id="monthSelect"></select>
+  <select id="yearSelect"></select>
+</div>
+
+<!-- Table -->
+<div class="table-container">
+  <table id="tracker">
+    <thead>
+      <tr id="tableHeadRow">
+        <th>Task / Date</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<!-- Analytics -->
+<div id="analytics"></div>
+
+<!-- Custom Right-Click Menu -->
+<div id="contextMenu">
+  🗑 Delete task
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
